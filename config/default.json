@@ -1,0 +1,13 @@
+{
+  "board": {
+    "rows": 8,
+    "cols": 8,
+    "mines": 10
+  },
+  "server": {
+    "port": 8000
+  },
+  "models": {
+    "manifestPath": "models/manifest.json"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "mines-livive-net",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "RL Minesweeper Arcade Cabinet — Human Intuition vs. 9 ONNX Neural Policies",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "serve": "python3 -m http.server 8000"
+  }
+}
